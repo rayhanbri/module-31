@@ -1,3 +1,47 @@
+
+
+// class Product{
+// //    malik = 'rayhan';
+
+//    constructor(name,price,brand){
+//     // console.log(name,price,brand)
+//     this.name = name;
+//     this.price = price;
+//     this.brandName=brand;
+//    }
+
+//    details(){
+//     console.log('i am details',this.name)
+//    }
+// }
+
+// // const iphone = new Product()
+// // console.log(iphone)
+// // console.log(iphone.details)
+
+
+// const iphone = new Product('iphone',"22","apple")
+// console.log(iphone)
+// iphone.details()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // class hodai{
  
 //   constructor(name,price,brand){

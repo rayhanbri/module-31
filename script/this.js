@@ -1,3 +1,8 @@
+// module - 08 
+//learn about this w3 school
+
+// console.log(this)
+
 //  const man = {
 //   name:'rayhan',
 //   // ei ta k bole method function ,object er bitor function likle .
